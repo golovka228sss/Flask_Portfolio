@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Карточка портфолио (как на картинке) */
+.portfolio-card {
+    background: #fff;
+    border: 1px solid #ccc;
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.header-blue {
+    grid-column: 1 / -1;
+    background-color: #a8d08d; /* Зеленая шапка как в ТЗ */
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+.avatar-area {
+    grid-row: 2;
+    text-align: center;
+    background: #eee;
+    padding: 20px;
+}
+
+.info-block {
+    background: #d9e1f2; /* Голубые блоки из ТЗ */
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.projects-block {
+    background: #d9e1f2;
+    grid-row: 2;
+    padding: 10px;
+}
+
+/* Формы */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    background: #4472c4;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

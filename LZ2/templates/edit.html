@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../static/style.css">
+    <title>Редактировать портфолио</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Редактирование профиля</h2>
+        <form method="POST">
+            <input type="text" name="name" placeholder="ФИО" value="{{ data[1] if data else '' }}" required>
+            <textarea name="short" placeholder="Краткое инфо">{{ data[2] if data else '' }}</textarea>
+            <textarea name="long" placeholder="Развернутая информация" rows="5">{{ data[3] if data else '' }}</textarea>
+            <textarea name="projects" placeholder="Список проектов">{{ data[4] if data else '' }}</textarea>
+            <button type="submit">Сохранить изменения</button>
+        </form>
+        <br>
+        <a href="/">На главную</a>
+    </div>
+</body>
+</html>

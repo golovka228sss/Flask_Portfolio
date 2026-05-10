@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/style.css">
+    <title>Регистрация — Агрегатор портфолио</title>
+</head>
+<body>
+    <div class="container">
+        <div class="portfolio-card" style="display: block; max-width: 400px; margin: 50px auto;">
+            <div class="header-blue">Регистрация нового пользователя</div>
+            
+            <div style="padding: 20px;">
+                <form action="{{ url_for('register') }}" method="POST">
+                    <div style="margin-bottom: 15px;">
+                        <label for="login">Придумайте логин:</label><br>
+                        <input type="text" id="login" name="login" required style="width: 100%;">
+                    </div>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <label for="password">Придумайте пароль:</label><br>
+                        <input type="password" id="password" name="password" required style="width: 100%;">
+                    </div>
+                    
+                    <button type="submit" style="width: 100%;">Зарегистрироваться</button>
+                </form>
+                
+                <p style="text-align: center; margin-top: 15px; font-size: 0.9em;">
+                    Уже есть аккаунт? <a href="{{ url_for('login') }}">Войти</a>
+                </p>
+                <p style="text-align: center; font-size: 0.8em;">
+                    <a href="{{ url_for('index') }}">На главную</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
