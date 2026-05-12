@@ -2,7 +2,7 @@ import sqlite3
 import os
 from datetime import datetime
 
-# Определяем путь к папке проекта
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_LOGS = os.path.join(BASE_DIR, 'instance', 'logs.db')
 
