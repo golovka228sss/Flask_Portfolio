@@ -6,10 +6,10 @@ from auth import init_users_db, register_user, login_user
 from logs import init_logs_db, log_action
 
 app = Flask(__name__)
-# В реальном проекте SECRET_KEY должен быть в .env
+
 app.secret_key = "VERY_SECRET_KEY_FOR_LAB_4" 
 
-# Сессия живет 3 минуты бездействия
+
 app.permanent_session_lifetime = timedelta(minutes=3)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -92,11 +92,8 @@ def not_found(e):
     return render_template('404.html'), 404
 
 if __name__ == '__main__':
-    # Сначала инициализируем все БД
     init_logs_db()
     init_users_db()
     init_portfolio_db()
     
-    # Запуск с SSL (HTTPS)
-    # Потребуется библиотека: pip install pyopenssl
     app.run(debug=True, ssl_context='adhoc')
